@@ -1,6 +1,15 @@
 # 拙纸日历 · Clumsy Paper Calendar
 
-一张安静留白、笨拙手写与稚拙小画的每日白纸日历。致敬 `clumsy-handwriting` 风格：现代纯白微肌理纸面、无网格无边框、轻重不均的手写字、朴素小物插画与极克制的低饱和情绪色点。
+一张安静留白、笨拙手写与稚拙小画的每日手撕台历。内置 **400 幅全年不重样** 喜茶风细线淡彩透明插画（160 张发呆小人微叙事 + 240 张烟火静物/花草/小动物/节令），纯本地离线运行，无需服务器。
+
+## 一键下载使用（v1.0.0）
+
+| 平台 | 直接下载链接 | 使用方式 |
+| :--- | :--- | :--- |
+| **安卓手机（Android）** | [下载 ClumsyCalendar-android.apk（87.7 MB）](https://github.com/jinferth/clumsy-calendar/releases/download/v1.0.0/ClumsyCalendar-android.apk) | 下载后直接安装即可离线使用 |
+| **Windows 电脑** | [下载 ClumsyCalendar-win.zip（236.9 MB）](https://github.com/jinferth/clumsy-calendar/releases/download/v1.0.0/ClumsyCalendar-win.zip) | 解压后双击 `ClumsyCalendar.exe` 即开即用（支持无边框透明「桌面贴片模式」） |
+
+> 完整发布说明与全部版本：https://github.com/jinferth/clumsy-calendar/releases/tag/v1.0.0
 
 ## 功能一览
 
