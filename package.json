@@ -1,0 +1,63 @@
+{
+  "name": "clumsy-calendar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "electron:dev": "electron .",
+    "pack:win": "npm run build && electron-builder --win portable",
+    "cap:android": "npm run build && npx cap sync android",
+    "gen:art": "node scripts/generate-400-art.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/filesystem": "^7.1.9",
+    "@capacitor/haptics": "^7.0.5",
+    "@capacitor/share": "^7.0.4",
+    "@fontsource/zcool-kuaile": "^5.3.1",
+    "lucide-react": "^0.511.0",
+    "lunar-javascript": "^1.7.3",
+    "lxgw-wenkai-webfont": "^1.7.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  },
+  "main": "electron/main.cjs",
+  "description": "拙纸日历",
+  "author": "clumsy-calendar",
+  "build": {
+    "appId": "app.clumsy.calendar",
+    "productName": "拙纸日历",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "ClumsyCalendar--portable.exe"
+    }
+  }
+}

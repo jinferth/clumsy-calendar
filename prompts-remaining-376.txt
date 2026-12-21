@@ -1,0 +1,411 @@
+# 拙纸日历 · 剩余 376 幅喜茶风细线淡彩插画清单（art_025 ~ art_400）
+
+【固定画风母版 Prompt A（静物/风景版）— 用于第一、二、四~八部分，替换 Subject】
+------------------------------------------------------------------------
+Generate a single minimalist Chinese hand-drawn illustration on a PURE SOLID WHITE (#FFFFFF) background.
+Subject: {替换下方对应的英文主题}
+Style: Modern HEYTEA clumsy-chic literary poster illustration — ultra-fine, slightly unsteady black fineliner/pencil sketchy ink outlines with tiny natural imperfections and authentic everyday details (NOT thick cartoon vector icons, NOT cartoonish). Very light, airy, low-saturation watercolor wash accents (at most 2 muted tones) applied sparingly.
+Composition: Centered object occupying ~62% of the square frame with generous pure #FFFFFF white margins on all sides.
+Strict constraints: PURE #FFFFFF background with no texture, no shadow borders, NO text, NO Chinese characters, NO letters, NO numbers, NO arrows.
+------------------------------------------------------------------------
+
+【固定画风母版 Prompt B（人物小场景专版）— 用于第三部分 art_121 ~ art_270 共 150 张，替换 Subject】
+------------------------------------------------------------------------
+Generate a single minimalist Chinese hand-drawn illustration on a PURE SOLID WHITE (#FFFFFF) background.
+Subject: {替换下方对应的英文主题}
+Style: Modern HEYTEA / Noritake clumsy-chic literary poster illustration — ultra-fine, slightly unsteady black fineliner/pencil sketchy ink outlines with tiny natural imperfections, simple dot eyes and minimal expression, slender sketchy limbs (NOT thick cartoon vector icons, NOT anime, NOT chibi). Very light, airy, low-saturation watercolor wash accents (at most 2 muted tones) applied sparingly to the prop or clothing accent.
+Composition: Centered tiny minimalist character and simple prop/micro-scene occupying ~58% of the square frame with generous pure #FFFFFF white margins on all sides.
+Strict constraints: PURE #FFFFFF background with no texture, no shadow borders, NO text, NO Chinese characters, NO letters, NO numbers, NO arrows.
+------------------------------------------------------------------------
+
+## 一、茶饮、咖啡与器物 (48)
+art_025 | 盖碗清茶 | a white porcelain Chinese gaiwan teacup with its lid slightly tilted and pale green tea inside
+art_026 | 手冲咖啡 | a slender glass pour-over coffee carafe with a paper filter cone dripping pale amber coffee
+art_027 | 摩卡壶 | a small classic aluminum stovetop moka pot with a tiny wisp of steam
+art_028 | 冰美式 | a tall clear glass of iced black coffee with three floating ice cubes and a slender straw
+art_029 | 抹茶拿铁 | a ceramic mug of pale matcha latte with a tiny wooden stir stick resting on a coaster
+art_030 | 保温杯 | a matte minimalist thermos flask with its small cup lid unscrewed beside it
+art_031 | 竹茶筅 | a traditional bamboo matcha whisk (chasen) resting beside a tiny ceramic scoop
+art_032 | 玻璃凉水壶 | a clear glass water carafe with a slice of pale yellow lemon floating inside
+art_033 | 小瓷奶盅 | a tiny white ceramic milk pitcher pouring a delicate drop beside a teaspoon
+art_034 | 冷泡茶瓶 | a slender glass cold-brew tea bottle with pale tea leaves resting at the bottom
+art_035 | 搪瓷杯 | a nostalgic white enamel mug with a thin muted-blue rim and a tiny chipped dot
+art_036 | 青瓷公道杯 | a pale celadon-green ceramic tea fairness pitcher resting on a small linen cloth
+art_037 | 柠檬苏打 | a short glass of sparkling water with tiny rising bubbles and a pale green lime wedge
+art_038 | 热可可 | a chunky ceramic mug of warm cocoa topped with two tiny pale marshmallows
+art_039 | 梅子酒杯 | a small round glass holding pale amber plum wine and one plump green plum inside
+art_040 | 竹制茶托 | a round woven bamboo coaster holding a tiny empty porcelain teacup
+art_041 | 茶漏 | a delicate woven bamboo tea strainer resting across the rim of a small bowl
+art_042 | 小汤勺 | two slender ceramic soup spoons resting casually side by side
+art_043 | 青花小碟 | a tiny white porcelain soy sauce dish with a faint hand-painted blue wave pattern
+art_044 | 砂锅 | a small rustic clay casserole pot with its lid slightly ajar and a wisp of steam
+art_045 | 木质托盘 | a minimalist rectangular wooden tray holding a single small teacup
+art_046 | 玻璃蜂蜜罐 | a small glass jar of pale golden honey with a wooden honey dipper leaning against it
+art_047 | 手摇磨豆机 | a vintage small wooden hand-crank coffee grinder with two stray coffee beans beside it
+art_048 | 方糖罐 | a tiny glass jar with four uneven white sugar cubes and a miniature metal tong
+art_049 | 小酒壶 | a slender ceramic sake flask beside a single tiny drinking cup
+art_050 | 茶罐 | a matte tin tea canister with a small blank paper label stuck slightly crooked
+art_051 | 木柄小奶锅 | a tiny enamel milk saucepan with a pale wooden handle warming on a minimalist trivet
+art_052 | 白瓷茶杯叠 | two simple white ceramic teacups stacked slightly off-center
+art_053 | 吸管杯 | a minimalist clear iced-tea cup with a soft sage-green straw
+art_054 | 竹筷与筷套 | a pair of bamboo chopsticks half-slipped out of a plain paper sleeve
+art_055 | 小醋瓶 | a tiny glass vinegar bottle with a cork stopper beside a porcelain spoon
+art_056 | 冰格 | a small pale-blue ice cube tray with two translucent ice cubes popped out beside it
+art_057 | 滤茶球 | a tiny stainless mesh tea infuser ball on a slender chain resting next to a cup
+art_058 | 桂花茶杯 | a clear glass teacup with tiny pale-yellow osmanthus petals floating on top
+art_059 | 柚子茶罐 | a round glass jar of pale yellow yuzu marmalade with a small wooden spoon
+art_060 | 豆浆碗 | a simple bowl of warm soy milk with a crisp fried dough stick (youtiao) resting beside it
+art_061 | 酸奶碗 | a small ceramic bowl of plain yogurt topped with three tiny pale berries and a spoon
+art_062 | 纸杯咖啡 | a minimalist plain white takeaway coffee cup with a pale kraft paper sleeve
+art_063 | 老式暖水瓶 | a retro tall thermos bottle with a muted-blue stripe and a cork stopper
+art_064 | 紫砂小壶 | a plump muted-terracotta clay teapot with a tiny tea leaf on its lid
+art_065 | 玻璃杯柠檬片 | a simple glass tumbler with two thin lemon slices and a tiny sprig of mint
+art_066 | 小茶宠 | a tiny clumsy ceramic frog tea pet sitting quietly on a small tea tray
+art_067 | 手绘杯垫 | a square fabric coaster with faint stitched edges and a single water ring mark
+art_068 | 红茶包 | a small paper tea bag dangling by its string over the rim of a white mug
+art_069 | 麦茶水壶 | a clear glass jug of pale amber barley tea beside a short glass
+art_070 | 小盐罐 | a tiny ceramic salt pot with a miniature wooden spoon sticking out
+art_071 | 陶瓷花瓶杯 | a chipped minimalist mug repurposed to hold a single slender green leaf
+art_072 | 午后茶点盘 | a small oval ceramic plate holding two plain square butter biscuits
+
+## 二、四季蔬果与家常吃食 (48)
+art_073 | 半颗牛油果 | a halved avocado showing its round pale-ochre pit with a small spoon beside it
+art_074 | 两颗枇杷 | two plump pale-ochre loquats attached to a slender twig with one muted-green leaf
+art_075 | 青提一串 | a small cluster of pale translucent green grapes resting on a shallow white saucer
+art_076 | 草莓三颗 | three hand-sketched strawberries with tiny muted-red watercolor tint on a small plate
+art_077 | 切开的无花果 | one whole fig and one halved fig showing delicate muted-red interior
+art_078 | 两颗荔枝 | two textured lychees with one half-peeled revealing pale translucent flesh
+art_079 | 烤红薯 | a warm roasted sweet potato split open in the middle with pale golden flesh and tiny steam wisps
+art_080 | 糖炒栗子 | five warm chestnuts in a small folded kraft paper bag with one cracked open
+art_081 | 青团两颗 | two round pale-matcha-green qingtuan rice balls resting on a small green leaf
+art_082 | 粽子 | a hand-wrapped triangular reed-leaf zongzi tied with a thin cotton string
+art_083 | 月饼一角 | a minimalist round mooncake with one neat quarter slice cut out beside a small fork
+art_084 | 汤圆一碗 | a small white bowl holding four round white glutinous rice balls with faint steam
+art_085 | 荷包蛋 | a sunny-side-up fried egg with a pale yellow yolk on a simple round plate
+art_086 | 饭团 | a plump triangular Japanese-style rice ball wrapped in a strip of dark seaweed
+art_087 | 牛角包 | a flaky hand-sketched croissant with pale ochre watercolor tint on a small napkin
+art_088 | 菠萝包 | a round Hong Kong pineapple bun with subtle criss-cross crust lines on a saucer
+art_089 | 小笼包蒸笼 | a tiny round bamboo steamer basket holding three delicate soup dumplings
+art_090 | 一碗白粥 | a plain bowl of steaming white congee beside a tiny saucer of pickled radish
+art_091 | 葱油拌面 | a shallow bowl of simple scallion oil noodles with charred green scallion strands
+art_092 | 红豆鲷鱼烧 | a single warm fish-shaped taiyaki pastry resting on a small folded paper
+art_093 | 烤玉米 | an ear of sweet corn on a slender wooden skewer with pale yellow watercolor kernels
+art_094 | 毛豆一碟 | a small dish of green edamame pods with two empty shells beside it
+art_095 | 番茄两个 | two plump ripe tomatoes on a short green vine stem
+art_096 | 青椒与蒜 | one curvy green bell pepper resting beside a small bulb of garlic
+art_097 | 莲藕切片 | two thin round lotus root slices showing delicate holes on a white plate
+art_098 | 萝卜一颗 | a freshly pulled white daikon radish with wispy pale-green leafy tops
+art_099 | 竹笋 | a single tapered spring bamboo shoot with layered pale-ochre sheaths
+art_100 | 水蜜桃 | a plump pale-pink peach with a single muted-green leaf resting on a saucer
+art_101 | 雪梨 | a pale-yellow Asian pear with a slender stem and one tiny leaf
+art_102 | 青苹果 | a crisp pale-green apple beside a thin crescent slice
+art_103 | 樱桃一对 | two muted-red cherries joined by their slender curved stems
+art_104 | 杨梅一碗 | a tiny white ceramic bowl holding a handful of muted-crimson bayberries
+art_105 | 石榴半颗 | a half-opened pomegranate showing a few tiny muted-red ruby seeds
+art_106 | 柠檬两颗 | one whole pale-yellow lemon and one sliced lemon half
+art_107 | 香蕉一根 | a single curved pale-yellow banana with its peel slightly opened at the tip
+art_108 | 菠萝切片 | a round slice of pale-yellow pineapple on a small dessert fork
+art_109 | 蓝莓几颗 | a tiny ceramic dish holding six dusty-blue blueberries
+art_110 | 桂圆一枝 | a small twig holding four round pale-ochre longan fruits
+art_111 | 花生几粒 | four unshelled peanuts with one cracked open showing two pale nuts
+art_112 | 核桃两颗 | two textured walnuts resting beside a simple wooden nutcracker
+art_113 | 冰棒一根 | a simple square popsicle on a wooden stick with two tiny melting drops
+art_114 | 布丁一杯 | a small caramel custard pudding unmolded on a saucer with a tiny spoon
+art_115 | 蛋挞一个 | a warm flaky egg tart with a pale-yellow custard center
+art_116 | 豆沙包 | a plump steamed white bun with a tiny muted-red dot stamped on top
+art_117 | 煎饺三只 | three crispy pan-fried dumplings lined up on a long narrow ceramic plate
+art_118 | 热汤年糕 | a small bowl of sliced rice cakes in clear broth with two pale green vegetable leaves
+art_119 | 芋圆甜品 | a small bowl of pale-ochre and lilac taro balls with a ceramic spoon
+art_120 | 桂花糕两块 | two neat translucent squares of pale-gold osmanthus jelly cake on a small dish
+
+## 三、喜茶极简发呆小人微叙事 (150) — 建议用上方「母版 B」
+art_121 | 抱大西瓜的小人 | a tiny Noritake/HEYTEA minimalist character hugging a giant slice of watermelon
+art_122 | 坐椅子发呆的小人 | a tiny minimalist character sitting backwards on a wooden chair resting chin on arms
+art_123 | 靠大石头的小人 | a tiny minimalist character casually leaning against a huge smooth boulder instead of pushing it
+art_124 | 摸小猫的小人 | a tiny minimalist character kneeling quietly to pat a napping cat
+art_125 | 端大面碗的小人 | a tiny minimalist character carefully carrying an oversized steaming noodle bowl
+art_126 | 站窗边的小人 | a tiny minimalist character standing by a tall minimalist window looking out at a drifting cloud
+art_127 | 背大帆布包的小人 | a tiny minimalist character walking slowly with a slightly oversized canvas tote bag
+art_128 | 吹蒲公英的小人 | a tiny minimalist character gently blowing a fluffy dandelion with tiny seeds floating away
+art_129 | 躺吊床的小人 | a tiny minimalist character napping lazily inside a simple curved hammock
+art_130 | 听黑胶的小人 | a tiny minimalist character sitting cross-legged on the floor next to a spinning vinyl record
+art_131 | 躲树叶下的小人 | a tiny minimalist character using a giant fallen ginkgo leaf as an umbrella
+art_132 | 踩滑板的小人 | a tiny minimalist character coasting calmly on a simple skateboard with hands in pockets
+art_133 | 提灯笼的小人 | a tiny minimalist character holding a small glowing muted-red paper lantern at dusk
+art_134 | 吃冰棒的小人 | a tiny minimalist character sitting on a low curb quietly eating a popsicle
+art_135 | 看海发呆的小人 | a tiny minimalist character sitting from behind looking at gentle sketchy ocean waves
+art_136 | 叠石头的小人 | a tiny minimalist character carefully balancing three smooth stones on top of each other
+art_137 | 泡脚的小人 | a tiny minimalist character sitting on a stool soaking feet in a small wooden tub with faint steam
+art_138 | 伸懒腰的小人 | a tiny minimalist character standing and stretching both arms high toward the sky
+art_139 | 抱抱枕的小人 | a tiny minimalist character hugging a big soft square cushion while daydreaming
+art_140 | 拿气球的小人 | a tiny minimalist character holding a single floating muted-red balloon on a long string
+art_141 | 看星星的小人 | a tiny minimalist character sitting on a small hill looking up at three tiny stars
+art_142 | 划小船的小人 | a tiny minimalist character drifting in a tiny wooden rowboat with oars resting
+art_143 | 长椅打盹的小人 | a tiny minimalist character curled up lightly on a quiet park bench
+art_144 | 寄信的小人 | a tiny minimalist character dropping a small cream envelope into a vintage green mailbox
+art_145 | 举咖啡杯的小人 | a tiny minimalist character holding up a warm mug with both hands smelling the aroma
+art_146 | 捡落叶的小人 | a tiny minimalist character crouching to pick up a fallen ochre autumn leaf
+art_147 | 裹围巾的小人 | a tiny minimalist character wrapped snugly in a long muted-red scarf on a chilly day
+art_148 | 戴草帽的小人 | a tiny minimalist character wearing an oversized straw sunhat strolling peacefully
+art_149 | 钓鱼发呆的小人 | a tiny minimalist character sitting on a small pier holding a fishing rod into calm water
+art_150 | 吹泡泡的小人 | a tiny minimalist character blowing three delicate floating soap bubbles
+art_151 | 梯子够云的小人 | a tiny minimalist character standing on a short wooden step-ladder reaching gently toward a small cloud
+art_152 | 拿相机的小人 | a tiny minimalist character holding a small vintage film camera taking a photo of a flower
+art_153 | 弹小吉他的小人 | a tiny minimalist character sitting on a stool strumming a small acoustic guitar
+art_154 | 扔纸飞机的小人 | a tiny minimalist character tossing a small white paper airplane into open air
+art_155 | 端盆栽的小人 | a tiny minimalist character carrying a tiny potted cactus with both hands
+art_156 | 躺大书页的小人 | a tiny minimalist character lying peacefully across a giant open book
+art_157 | 坐大茶壶的小人 | a tiny minimalist character perched calmly on top of a giant clay teapot
+art_158 | 推大柿子的小人 | a tiny minimalist character gently rolling a giant muted-terracotta persimmon
+art_159 | 看蜗牛的小人 | a tiny minimalist character crouching on the ground watching a tiny snail crawl
+art_160 | 给花撑伞的小人 | a tiny minimalist character holding a tiny umbrella over a single wildflower in light rain
+art_161 | 窗边听歌的小人 | a tiny minimalist character wearing simple headphones standing quietly by a window
+art_162 | 烤火取暖的小人 | a tiny minimalist character warming both hands beside a tiny glowing candle
+art_163 | 晒太阳闭眼的小人 | a tiny minimalist character sitting on a wooden chair tilting face gently up to pale sunlight
+art_164 | 拎菜篮的小人 | a tiny minimalist character carrying a small woven basket with a sprig of green onion peeking out
+art_165 | 看时钟发呆的小人 | a tiny minimalist character sitting quietly beside a giant minimalist round wall clock
+art_166 | 荡秋千的小人 | a tiny minimalist character sitting lazily on a simple rope swing
+art_167 | 拖大枕头的小人 | a tiny minimalist character sleepily dragging a fluffy pillow
+art_168 | 和小鸟对视的小人 | a tiny minimalist character sitting on a low wall facing a tiny perched sparrow
+art_169 | 画画的小人 | a tiny minimalist character sitting at a tiny easel holding a slender paintbrush
+art_170 | 雪地留脚印的小人 | a tiny minimalist character walking calmly leaving three tiny footprints in sparse snow
+art_171 | 喝大冰茶的小人 | a tiny minimalist character sipping happily from a giant iced tea cup with a tall straw
+art_172 | 挥手招手的小人 | a tiny minimalist character standing in wide whitespace raising one hand in a gentle quiet wave
+art_173 | 睡在大牛角包上的小人 | a tiny minimalist character napping curled up on top of a giant flaky pale-ochre croissant
+art_174 | 坐大蘑菇上的小人 | a tiny minimalist character sitting calmly on a giant forest mushroom swinging legs
+art_175 | 划树叶小船的小人 | a tiny minimalist character paddling a giant floating pale-green leaf across calm ripples
+art_176 | 靠大咖啡豆的小人 | a tiny minimalist character leaning lazily against a giant roasted coffee bean
+art_177 | 抱大饭团的小人 | a tiny minimalist character hugging a giant triangular rice ball wrapped in dark seaweed
+art_178 | 爬书山的小人 | a tiny minimalist character climbing up a tall uneven stack of five minimalist books
+art_179 | 坐大茶杯里泡澡的小人 | a tiny minimalist character soaking peacefully inside a giant steaming porcelain teacup
+art_180 | 推大毛线球的小人 | a tiny minimalist character gently rolling a giant pale-ochre yarn ball forward
+art_181 | 扛大葱回家的小人 | a tiny minimalist character strolling home proudly carrying a giant green scallion over one shoulder
+art_182 | 坐云朵上垂钓的小人 | a tiny minimalist character sitting on a small puffy cloud dangling a fishing line into empty whitespace
+art_183 | 撑荷叶躲雨的小人 | a tiny minimalist character walking in gentle rain holding a giant round lotus leaf overhead
+art_184 | 抱大仙人掌的小人 | a tiny minimalist character cautiously hugging a giant potted cactus with a tiny flower on top
+art_185 | 靠大月亮打盹的小人 | a tiny minimalist character sleeping curled gently inside the curve of a pale-yellow crescent moon
+art_186 | 坐在大橘子上的小人 | a tiny minimalist character perched calmly atop a giant muted-orange mandarin peeling a tiny section
+art_187 | 拎着大水壶浇花的小人 | a tiny minimalist character tilting an oversized pale-blue watering can over a single tiny sprout
+art_188 | 站在大地球仪上的小人 | a tiny minimalist character balancing lightly atop a minimalist round globe looking into the distance
+art_189 | 躲在大书本后的小人 | a tiny minimalist character peeking shyly over the top edge of a giant standing hardcover book
+art_190 | 抱着大面包走路的小人 | a tiny minimalist character walking home happily hugging a giant crusty baguette taller than itself
+art_191 | 坐在大唱片上的小人 | a tiny minimalist character sitting cross-legged on a giant spinning vinyl record
+art_192 | 举着大蒲公英飞的小人 | a tiny minimalist character floating gently upward clinging to a giant fluffy dandelion stem
+art_193 | 阳台晾衣服的小人 | a tiny minimalist character tiptoeing to clip a plain white shirt onto a thin clothesline
+art_194 | 窗台浇多肉的小人 | a tiny minimalist character using a tiny spoon to water a small potted succulent on a sill
+art_195 | 蹲路边逗狗的小人 | a tiny minimalist character crouching cheerfully to offer a pat to a tiny wagging puppy
+art_196 | 趴地毯看书的小人 | a tiny minimalist character lying flat on its stomach kicking heels gently while reading an open book
+art_197 | 端热茶吹气的小人 | a tiny minimalist character holding a small steaming mug near its lips blowing gently
+art_198 | 叠纸飞机的小人 | a tiny minimalist character sitting on the floor carefully folding a crisp white paper airplane
+art_199 | 放纸船入水的小人 | a tiny minimalist character crouching by a shallow ripple placing a tiny paper boat on the water
+art_200 | 削苹果皮的小人 | a tiny minimalist character sitting on a stool concentrating on peeling one long unbroken apple skin
+art_201 | 吃热汤面的小人 | a tiny minimalist character lifting long noodles from a steaming bowl with chopsticks
+art_202 | 啃烤红薯的小人 | a tiny minimalist character sitting on a low step blowing on a warm split roasted sweet potato
+art_203 | 窝沙发盖毯子的小人 | a tiny minimalist character tucked up to the chin in a pale-ochre blanket on a simple armchair
+art_204 | 戴耳机摇晃的小人 | a tiny minimalist character standing with eyes closed swaying gently to music in retro headphones
+art_205 | 踩水坑的小人 | a tiny minimalist character wearing simple rain boots stepping playfully into a tiny puddle
+art_206 | 穿雨衣等雨停的小人 | a tiny minimalist character in a pale-yellow raincoat standing quietly under an awning watching rain
+art_207 | 摇蒲扇乘凉的小人 | a tiny minimalist character sitting on a bamboo stool lazily fanning itself with a palm-leaf fan
+art_208 | 吃冰镇西瓜的小人 | a tiny minimalist character sitting barefoot on a wooden step scooping from half a watermelon
+art_209 | 树荫下小憩的小人 | a tiny minimalist character leaning back against a slender tree trunk with a hat over its face
+art_210 | 迎着微风走路的小人 | a tiny minimalist character walking calmly forward as a long muted-blue scarf trails behind in the wind
+art_211 | 举着小花散步的小人 | a tiny minimalist character strolling slowly holding a single wildflower behind its back
+art_212 | 提菜篮买菜的小人 | a tiny minimalist character walking gently with a tote bag of bread, greens, and a tiny flower
+art_213 | 等公交发呆的小人 | a tiny minimalist character standing quietly beside a minimalist round bus-stop sign hands in pockets
+art_214 | 靠火车窗看风景的小人 | a tiny minimalist character resting chin in hand looking out a rounded train window at distant hills
+art_215 | 拖行李箱远行的小人 | a tiny minimalist character standing calmly beside a small vintage suitcase waiting to depart
+art_216 | 看地图找路的小人 | a tiny minimalist character holding a wide unfolded paper map slightly bigger than its upper body
+art_217 | 骑单车买花的小人 | a tiny minimalist character pedaling a slender bicycle with a small bouquet in the front basket
+art_218 | 推单车慢走的小人 | a tiny minimalist character walking slowly beside a vintage bicycle along a quiet dusk path
+art_219 | 坐阶梯喝饮料的小人 | a tiny minimalist character sitting on two stone steps sipping from a clear iced-tea cup
+art_220 | 踮脚够书架的小人 | a tiny minimalist character standing on tiptoes reaching up for a book on a high floating shelf
+art_221 | 擦眼镜发呆的小人 | a tiny minimalist character holding round glasses up to the light gently wiping the lens
+art_222 | 写日记托腮的小人 | a tiny minimalist character sitting at a tiny table resting chin on one hand over an open notebook
+art_223 | 贴邮票寄信的小人 | a tiny minimalist character carefully pressing a tiny stamp onto a cream envelope
+art_224 | 泡手冲咖啡的小人 | a tiny minimalist character pouring hot water slowly from a gooseneck kettle into a coffee dripper
+art_225 | 煮小锅面的小人 | a tiny minimalist character standing beside a tiny steaming pot holding a pair of chopsticks
+art_226 | 烤吐司等弹出的小人 | a tiny minimalist character waiting patiently in front of a tiny retro toaster
+art_227 | 揉面团做面包的小人 | a tiny minimalist character wearing a simple apron kneading a plump lump of dough on a table
+art_228 | 切柠檬片的小人 | a tiny minimalist character carefully slicing a pale-yellow lemon on a tiny wooden board
+art_229 | 摇摇晃晃端托盘的小人 | a tiny minimalist character carefully balancing a small tray with two teacups while walking
+art_230 | 帮小猫擦爪子的小人 | a tiny minimalist character gently holding a tiny towel beside a sitting cat
+art_231 | 和小猫一起晒太阳的小人 | a tiny minimalist character sitting cross-legged next to a curled-up cat in a patch of pale sunlight
+art_232 | 被小狗牵着走的小人 | a tiny minimalist character strolling casually behind an eager tiny puppy on a long loose leash
+art_233 | 喂池塘小鸭的小人 | a tiny minimalist character crouching by water tossing tiny crumbs toward a floating duck
+art_234 | 仰头看飞鸟的小人 | a tiny minimalist character standing still tilting head back to watch two tiny swallows pass overhead
+art_235 | 追蝴蝶跑的小人 | a tiny minimalist character jogging lightly with an outstretched hand toward a pale-yellow butterfly
+art_236 | 接飘落雪花的小人 | a tiny minimalist character holding both palms open upward catching three tiny drifting snowflakes
+art_237 | 堆小雪人的小人 | a tiny minimalist character placing a tiny scarf around a miniature clumsy snowman
+art_238 | 烤手取暖的小人 | a tiny minimalist character squatting beside a tiny clay brazier warming hands and roasting an orange
+art_239 | 樱花树下仰望的小人 | a tiny minimalist character standing peacefully beneath a slender branch dropping three pale-pink petals
+art_240 | 赏桂花闻香的小人 | a tiny minimalist character standing on tiptoe gently sniffing a tiny sprig of pale-gold osmanthus
+art_241 | 踩落叶听响的小人 | a tiny minimalist character walking slowly across four scattered ochre autumn leaves
+art_242 | 拿网兜抓萤火虫的小人 | a tiny minimalist character holding a small net watching two glowing pale-yellow fireflies drift by
+art_243 | 放孔明灯的小人 | a tiny minimalist character releasing a soft glowing pale-ochre sky lantern into quiet air
+art_244 | 屋顶看夕阳的小人 | a tiny minimalist character sitting calmly on a sloped tiled roof watching a pale coral sun set
+art_245 | 海边捡贝壳的小人 | a tiny minimalist character bending down by gentle shore ripples picking up a small scallop shell
+art_246 | 踩沙滩留脚印的小人 | a tiny minimalist character walking barefoot holding its shoes in one hand along a quiet waterline
+art_247 | 露营搭帐篷的小人 | a tiny minimalist character sitting beside a minimalist triangular tent holding a warm enamel mug
+art_248 | 拿手电筒找东西的小人 | a tiny minimalist character shining a soft pale-yellow cone of light from a tiny flashlight
+art_249 | 吹蜡烛许愿的小人 | a tiny minimalist character closing eyes gently in front of a tiny cupcake with one lit candle
+art_250 | 撕日历页的小人 | a tiny minimalist character happily tearing a fresh white sheet off a small wall calendar
+art_251 | 给植物听音乐的小人 | a tiny minimalist character placing a pair of small headphones gently around a potted houseplant
+art_252 | 和影子玩耍的小人 | a tiny minimalist character waving playfully at its own slightly exaggerated sketchy shadow
+art_253 | 倒立看世界的小人 | a tiny minimalist character doing a wobbly clumsy handstand in open whitespace
+art_254 | 举着小白旗投降的小人 | a tiny minimalist character sitting cross-legged casually waving a tiny blank white flag
+art_255 | 抱膝发呆的小人 | a tiny minimalist character sitting alone hugging both knees gently staring into open air
+art_256 | 躺在草地数云的小人 | a tiny minimalist character lying flat on its back pointing one finger up at a drifting cloud
+art_257 | 坐秋千晃腿的小人 | a tiny minimalist character perched on a high wooden swing kicking legs gently into open space
+art_258 | 拿放大镜看蚂蚁的小人 | a tiny minimalist character crouching low holding a magnifying glass over a tiny leaf and dot
+art_259 | 跳绳的小人 | a tiny minimalist character mid-hop jumping over a slender curved jump rope
+art_260 | 打羽毛球的小人 | a tiny minimalist character reaching lightly up with a slim racket toward a tiny shuttlecock
+art_261 | 两人碰杯喝茶的小人 | two tiny minimalist characters sitting across a low table clinking small ceramic teacups
+art_262 | 两人共撑一伞的小人 | two tiny minimalist characters walking closely under one simple tilted umbrella in light rain
+art_263 | 背靠背看书的小人 | two tiny minimalist characters sitting back-to-back on the floor each reading a small book
+art_264 | 一起看月亮的小人 | two tiny minimalist characters sitting side by side on a low wall looking up at a crescent moon
+art_265 | 互相递橘子的小人 | two tiny minimalist characters facing each other passing a plump muted-orange mandarin
+art_266 | 一起放风筝的小人 | two tiny minimalist characters standing in a breeze flying one tiny diamond kite together
+art_267 | 长椅并排发呆的小人 | two tiny minimalist characters sitting quietly at opposite ends of a park bench sharing silence
+art_268 | 挥手告别的小人 | two tiny minimalist characters standing slightly apart gently waving goodbye to each other
+art_269 | 一起吃西瓜的小人 | two tiny minimalist characters sitting side by side each holding a wedge of watermelon
+art_270 | 并肩散步的小人 | two tiny minimalist characters strolling slowly side by side with hands in pockets
+
+## 四、花草树木与自然小物 (28)
+art_271 | 一支玉兰花 | a single slender magnolia branch with one half-opened creamy white blossom
+art_272 | 桃花枝 | a delicate spring peach blossom twig with three pale pink flowers
+art_273 | 一朵雏菊 | a simple white chamomile daisy with a pale yellow center leaning gently
+art_274 | 向日葵 | a clumsy hand-sketched sunflower with muted-ochre petals
+art_275 | 铃兰花 | a slender stem of lily-of-the-valley with tiny drooping white bell flowers
+art_276 | 桂花枝 | a small osmanthus twig with clusters of tiny pale-gold blossoms
+art_277 | 荷叶与水珠 | a round pale-sage lotus leaf holding two tiny glistening water droplets
+art_278 | 芦苇两支 | two tall feathery autumn reeds bending gently in the wind
+art_279 | 松果一颗 | a hand-sketched rustic pinecone with delicate overlapping scales
+art_280 | 四叶草 | a slender pale-green four-leaf clover growing from a tiny patch of soil
+art_281 | 狗尾巴草 | two curving fluffy foxtail grass stalks swaying gently
+art_282 | 多肉盆栽 | a tiny rosette succulent in a small round pale-terracotta pot
+art_283 | 琴叶榕小盆 | a small indoor fiddle-leaf fig plant in a simple white ceramic planter
+art_284 | 龟背竹叶 | a single minimalist monstera leaf with organic fenestrations
+art_285 | 尤加利叶 | a slender sprig of muted dusty-blue eucalyptus leaves
+art_286 | 棉花枝 | a slender dried cotton stem with two fluffy white cotton bolls
+art_287 | 红枫叶 | a single muted-terracotta maple leaf drifting downward
+art_288 | 梧桐叶 | a large hand-sketched plane tree autumn leaf in pale ochre
+art_289 | 竹笋与竹叶 | a slender bamboo stalk with three delicate pale-green leaves
+art_290 | 苔藓石头 | a smooth river stone topped with a tiny patch of soft matcha-green moss
+art_291 | 蘑菇三朵 | a cluster of three slender forest mushrooms of varying heights
+art_292 | 海边贝壳 | a delicate fan-shaped scallop shell resting beside a tiny spiral seashell
+art_293 | 鹅卵石叠 | three smooth flat river pebbles stacked carefully in balance
+art_294 | 绣球花一球 | a soft round cluster of pale dusty-blue hydrangea blossoms
+art_295 | 郁金香两支 | two curving tulips in pale muted coral leaning gently toward each other
+art_296 | 麦穗两束 | two curving golden-ochre wheat stalks crossed lightly
+art_297 | 柿子枝头 | a bare autumn twig holding two glowing muted-orange persimmons
+art_298 | 小小盆景树 | a tiny twisted minimalist bonsai pine in a shallow rectangular ceramic tray
+
+## 五、居家角落与日常小物 (28)
+art_299 | 老式台灯 | a minimalist pleated-shade desk lamp casting a soft pale-yellow glow
+art_300 | 香薰蜡烛 | a small glass-jar scented candle with a tiny flickering pale-gold flame
+art_301 | 圆框眼镜 | a pair of thin round wire-frame glasses folded loosely
+art_302 | 胶片相机 | a compact vintage rangefinder film camera with a thin neck strap
+art_303 | 黑胶唱片机 | a minimalist wooden turntable with a black vinyl record and tonearm
+art_304 | 小闹钟 | a retro twin-bell bedside alarm clock with simple sketchy hands
+art_305 | 木质衣架 | a simple wooden coat hanger holding a light draped linen scarf
+art_306 | 帆布鞋一双 | a pair of worn minimalist white canvas sneakers placed slightly askew
+art_307 | 草编托特包 | a hand-woven straw basket bag with two slender leather handles
+art_308 | 旧皮箱 | a small vintage leather suitcase with one faint travel sticker
+art_309 | 折叠伞 | a compact folded umbrella with a wooden handle and wrist loop
+art_310 | 钥匙串 | two vintage brass keys on a simple wire ring with a tiny wooden tag
+art_311 | 复古耳机 | a pair of slim retro on-ear headphones with a coiled cord
+art_312 | 磁带一盘 | a classic cassette tape with a blank pale paper label
+art_313 | 笔记本与钢笔 | a cloth-bound pocket notebook with a slender fountain pen resting across it
+art_314 | 胶带与剪刀 | a roll of pale sage washi tape beside a pair of small brass scissors
+art_315 | 玻璃沙漏 | a slender glass hourglass with pale ochre sand halfway trickling down
+art_316 | 小风铃 | a clear glass Japanese furin wind chime with a pale paper strip fluttering below
+art_317 | 陶瓷香插 | a tiny pebble-shaped ceramic incense holder with a slender rising wisp of smoke
+art_318 | 折叠木椅 | a simple wooden folding chair seen from a quiet side angle
+art_319 | 窗帘一角 | a light translucent white linen curtain gently billowing inward by an open window
+art_320 | 木质书架一格 | five books of uneven heights leaning casually on a simple shelf
+art_321 | 小收音机 | a tiny retro tabletop radio with a short tilted antenna
+art_322 | 浇花水壶 | a slender long-spout metal watering can tinted pale slate blue
+art_323 | 毛线团与棒针 | a round ball of pale ochre yarn with two slender wooden knitting needles
+art_324 | 火柴盒 | a small matchbox half-slid open with two wooden matches resting beside it
+art_325 | 明信片 | a minimalist blank postcard with a tiny wavy postage stamp in the corner
+art_326 | 一盏小夜灯 | a tiny round frosted-glass bedside nightlight emitting a faint pale-yellow halo
+
+## 六、小动物的安静瞬间 (28)
+art_327 | 伸懒腰的猫 | a minimalist sketchy cat arching its back in a long slow stretch
+art_328 | 纸箱里的猫 | a small clumsy cat peeking calmly out of a plain open cardboard box
+art_329 | 看鱼缸的猫 | a sitting cat seen from behind staring quietly at a tiny fishbowl
+art_330 | 趴着打盹的狗 | a sleepy little dog resting its chin flat between its front paws
+art_331 | 摇尾巴的小狗 | a simple clumsy-chic little puppy sitting obediently with a wagging tail line
+art_332 | 树枝上的麻雀 | two plump little sparrows perched close together on a bare twig
+art_333 | 飞过云边的燕子 | two slender swallows gliding gracefully across a tiny wisp of cloud
+art_334 | 池塘里的小鸭子 | a peaceful little duck floating on three delicate water ripple lines
+art_335 | 吃胡萝卜的兔子 | a quiet round white rabbit nibbling a tiny pale-ochre carrot
+art_336 | 缩成一团的刺猬 | a tiny round sketchy hedgehog with delicate fine quill lines
+art_337 | 捧坚果的松鼠 | a small squirrel holding a tiny acorn with both paws
+art_338 | 慢吞吞的乌龟 | a calm little tortoise carrying a tiny wildflower on its shell
+art_339 | 荷叶上的青蛙 | a tiny pale-green frog sitting serenely on a round lotus pad
+art_340 | 游动的小金鱼 | a graceful little muted-red goldfish with flowing translucent tail fins
+art_341 | 浮出水面的鲸鱼 | a gentle minimalist dusty-blue whale spouting a tiny delicate water arc
+art_342 | 坐着的小熊 | a clumsy hand-sketched little bear sitting quietly holding a tiny honey jar
+art_343 | 吃竹子的小熊猫 | a relaxed minimalist panda sitting lazily holding a slender bamboo shoot
+art_344 | 蜷睡的小狐狸 | a small muted-ochre fox curled up peacefully with its fluffy tail
+art_345 | 散步的小鹿 | a slender quiet fawn standing lightly beside a tiny sprout
+art_346 | 屋檐下的猫头鹰 | a tiny round owl perched silently with half-closed sleepy eyes
+art_347 | 爬行的蜗牛 | a tiny snail leaving a faint dotted trail toward a leaf
+art_348 | 停在花上的蝴蝶 | a delicate pale-yellow butterfly resting lightly on a single wildflower
+art_349 | 萤火虫两只 | two tiny fireflies with soft pale-yellow glow dots drifting above grass
+art_350 | 水母一只 | a translucent pale-blue jellyfish drifting upward with slender tentacles
+art_351 | 企鹅两只 | two tiny minimalist penguins standing quietly side by side
+art_352 | 柴犬背影 | a plump shiba inu dog sitting from behind with a curled tail
+art_353 | 窗帘后的猫尾巴 | a long curved cat tail peeking out from beneath a simple linen curtain
+art_354 | 晒肚皮的猫 | a relaxed cat lying upside down on its back soaking in warmth
+
+## 七、出行、街道与风景一角 (24)
+art_355 | 复古单车 | a slender vintage city bicycle parked quietly with a small woven front basket
+art_356 | 小木船 | a simple wooden rowboat tied to a short wooden post on calm water
+art_357 | 纸折小船 | a hand-folded white paper boat floating on two pale-blue water ripples
+art_358 | 纸飞机 | a minimalist folded paper airplane with a faint dashed flight trail behind it
+art_359 | 火车车窗 | a rounded train window framing a passing silhouette of distant hills and a utility pole
+art_360 | 电车一节 | a cute retro single-car tram with a tiny overhead pantograph
+art_361 | 小帆船 | a minimalist sailboat with a pale dusty-blue triangular sail on calm sea
+art_362 | 热气球 | a gentle floating hot-air balloon striped in pale ochre and muted blue
+art_363 | 候车亭长椅 | a quiet wooden bus-stop bench beside a slender round bus stop sign
+art_364 | 街角邮筒 | a classic round muted-green street postbox standing beside a small tuft of grass
+art_365 | 路灯一盏 | a tall slender vintage streetlamp casting a soft pale-yellow circle of light
+art_366 | 电线杆与飞鸟 | a simple wooden utility pole with two thin power lines and three tiny perched birds
+art_367 | 拱形小石桥 | a graceful small stone arch bridge over gentle sketching water ripples
+art_368 | 白色灯塔 | a slender coastal lighthouse on a small rocky outcrop with a faint beam of light
+art_369 | 露营小帐篷 | a minimalist triangular canvas camping tent pitched beside a tiny pine tree
+art_370 | 小木屋 | a tiny pitched-roof wooden cabin with a wisp of chimney smoke
+art_371 | 红瓦老房子 | a quiet corner of an old Chinese tiled roof with a tiny cat silhouette
+art_372 | 花格旧窗户 | a traditional minimalist wooden lattice window with a small potted plant on the sill
+art_373 | 公园秋千 | an empty minimalist wooden park swing hanging from two long ropes
+art_374 | 远山几重 | three overlapping layers of soft misty pale-blue mountain ridges
+art_375 | 巷口小店雨棚 | a tiny quiet street-corner awning with a warm glowing round lamp
+art_376 | 咖啡馆外摆桌 | a tiny round bistro table with two slender chairs and one teacup
+art_377 | 一张火车票 | a tiny retro notched paper train ticket resting diagonally
+art_378 | 爬升的小飞机 | a tiny minimalist airplane ascending gently into open sky with a soft contrail
+
+## 八、天象、节令与诗意意象 (22)
+art_379 | 初升朝日 | a pale muted-coral morning sun rising gently over a single horizon line
+art_380 | 落日余晖 | a soft round setting sun dipping behind two gentle ocean waves
+art_381 | 一朵蓬松云 | a single fluffy hand-sketched cumulus cloud tinted faint misty blue
+art_382 | 积雨云与小雨 | a small soft cloud releasing five delicate slanted raindrop lines
+art_383 | 雨后双彩虹 | a delicate pale watercolor rainbow arc emerging from a tiny cloud
+art_384 | 初雪飘落 | five delicate uneven hand-drawn snowflakes drifting gently downward
+art_385 | 堆小雪人 | a tiny clumsy snowman with two dot eyes and a pale muted-red scarf
+art_386 | 一轮满月 | a luminous pale-butter-yellow full moon with a wisp of cloud passing across
+art_387 | 上弦月 | a crisp half-moon accompanied by three tiny hand-drawn stars
+art_388 | 流星划过 | a delicate shooting star leaving a slender tapering arc across quiet space
+art_389 | 蒲扇一把 | a traditional woven palm-leaf summer hand fan
+art_390 | 竹编折扇 | a half-opened plain paper folding fan with bamboo ribs
+art_391 | 红包一枚 | a minimalist muted-terracotta red envelope sealed neatly
+art_392 | 春联卷轴 | two slender rolled-up muted-red paper scrolls tied with a thin ribbon
+art_393 | 清明纸鸢 | a delicate swallow-shaped traditional kite drifting on a thin string
+art_394 | 端午香囊 | a small embroidered sage-green fabric sachet with a slender tassel
+art_395 | 中秋玉兔 | a tiny minimalist rabbit silhouette sitting quietly inside a pale yellow full moon
+art_396 | 腊梅一枝 | a slender dark winter twig with four tiny pale-yellow wintersweet blossoms
+art_397 | 围炉煮茶 | a tiny clay charcoal brazier warming a small teapot and two roasted oranges
+art_398 | 平安果 | a plump muted-red apple wrapped loosely in a tiny square of pale linen
+art_399 | 晴天娃娃 | a cute minimalist white cloth teru-teru-bozu weather doll hanging by a thread
+art_400 | 留白的一天 | a single tiny hand-drawn minimalist spiral doodle floating peacefully in open whitespace

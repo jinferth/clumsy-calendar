@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+release/
+
+# Android build artifacts (re-generated in CI via cap sync + gradle)
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
